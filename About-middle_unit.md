@@ -1,6 +1,6 @@
 # middle_unit
 
-This is a test framework a little bit larger than the smallest one, called MinUnit.
+A test framework, a little bit larger than the smallest one, called MinUnit.
 
 ## Introduction
 
