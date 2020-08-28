@@ -64,5 +64,33 @@ int main()
     return 0;
 }
 ```    
+### The result of the test
+
+A result of test is shown in console like below:
+```
+{run_target_test_add : START}
+    [target_test_add_001 : START]
+        = result : OK
+        = res : OK
+    [target_test_add_001 : PASSED]
+    [target_test_add_002 : START]
+        = result : OK
+        = res : OK
+    [target_test_add_002 : PASSED]
+    [target_test_add_003 : START]
+        = result : OK
+        = res : OK
+    [target_test_add_003 : PASSED]
+    [target_test_add_004 : START]
+        = res : OK
+    [target_test_add_004 : PASSED]
+{run_target_test_add : ALL PASSED}
+    [4 tests exeucted.]
+    [4 tests passed.]
+    [0 tests failed.]
+```
+
+
+
 
 
