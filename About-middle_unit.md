@@ -61,6 +61,7 @@ The updated code below:
 
 extern int tests_run;
 extern int tests_passed;
-extern int tests_failed;```
+extern int tests_failed;
+```
 
 The framework is consts of 3 macros, mu_assert(), mu_run_test(), and mu_run_all_test().
